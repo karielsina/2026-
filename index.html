@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OpenStreetMap &#xAC70;&#xB9AC;&#xCE21;&#xC815;</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="measure-panel" aria-labelledby="app-title">
+        <div class="heading">
+          <p class="eyebrow">OpenStreetMap Nominatim</p>
+          <h1 id="app-title">&#xAC70;&#xB9AC;&#xCE21;&#xC815;</h1>
+        </div>
+
+        <form id="distance-form" class="distance-form">
+          <label class="field">
+            <span>&#xCD9C;&#xBC1C;&#xC9C0;</span>
+            <input
+              id="origin"
+              name="origin"
+              type="text"
+              autocomplete="off"
+              placeholder="&#xC608;: &#xC11C;&#xC6B8;&#xC5ED;"
+              required
+            >
+          </label>
+
+          <label class="field">
+            <span>&#xB3C4;&#xCC29;&#xC9C0;</span>
+            <input
+              id="destination"
+              name="destination"
+              type="text"
+              autocomplete="off"
+              placeholder="&#xC608;: &#xBD80;&#xC0B0;&#xC5ED;"
+              required
+            >
+          </label>
+
+          <button type="submit" id="submit-button">&#xAC70;&#xB9AC; &#xACC4;&#xC0B0;</button>
+        </form>
+
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+
+        <section id="result" class="result" hidden>
+          <dl>
+            <div>
+              <dt>&#xCD9C;&#xBC1C;&#xC9C0;</dt>
+              <dd id="origin-name"></dd>
+            </div>
+            <div>
+              <dt>&#xB3C4;&#xCC29;&#xC9C0;</dt>
+              <dd id="destination-name"></dd>
+            </div>
+            <div class="distance-row">
+              <dt>&#xCD1D;&#xAC70;&#xB9AC;</dt>
+              <dd id="distance"></dd>
+            </div>
+          </dl>
+          <a id="map-link" class="map-link" href="#" target="_blank" rel="noopener noreferrer">
+            &#xC9C0;&#xB3C4;&#xC5D0;&#xC11C; &#xBCF4;&#xAE30;
+          </a>
+        </section>
+      </section>
+    </main>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
